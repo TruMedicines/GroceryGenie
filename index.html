@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>GroceryGenie - Safeway Visual Assistant</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.17.0/dist/tf.min.js"></script>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>🛒 GroceryGenie</h1>
+      <p>Safeway Real-Time Visual Search</p>
+    </header>
+
+    <div class="main">
+      <!-- List Panel -->
+      <div id="list-panel">
+        <h2>My Shopping List <span id="progress">0/0</span></h2>
+        <ul id="shopping-list"></ul>
+        <button onclick="addNewItem()" class="btn">+ Add Favorite Item</button>
+        <button onclick="clearList()" class="btn secondary">Clear List</button>
+      </div>
+
+      <!-- Camera View -->
+      <div id="camera-container">
+        <video id="video" autoplay playsinline muted></video>
+        <canvas id="overlay" width="640" height="480"></canvas>
+        
+        <div id="hud">
+          <span id="status">Loading AI model...</span>
+          <div class="controls">
+            <button onclick="toggleCamera()" id="toggle-btn">Pause</button>
+            <button onclick="captureReference()">📸 Save as New Item</button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>Point camera at shelves • Green boxes = your items</p>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

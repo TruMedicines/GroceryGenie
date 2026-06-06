@@ -1,0 +1,32 @@
+{
+  "items": [
+    {
+      "id": 1,
+      "name": "Ben & Jerry's Cherry Garcia",
+      "brand": "Ben & Jerry's",
+      "imageUrl": "https://picsum.photos/id/1015/300/300",
+      "embedding": null
+    },
+    {
+      "id": 2,
+      "name": "Oroweat 100% Whole Wheat Bread",
+      "brand": "Oroweat",
+      "imageUrl": "https://picsum.photos/id/102/300/300",
+      "embedding": null
+    },
+    {
+      "id": 3,
+      "name": "Fairlife 2% Milk",
+      "brand": "Fairlife",
+      "imageUrl": "https://picsum.photos/id/106/300/300",
+      "embedding": null
+    },
+    {
+      "id": 4,
+      "name": "Tillamook Sharp Cheddar Cheese",
+      "brand": "Tillamook",
+      "imageUrl": "https://picsum.photos/id/1080/300/300",
+      "embedding": null
+    }
+  ]
+}
